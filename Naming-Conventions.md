@@ -22,3 +22,4 @@ The following transformations have been used for descriptions of non-ETC points:
 
 **{P,Q}-bicevian centroidal collineation** - the collineation which brings the cevian triangle of P={u,v,w} into the cevian triangle of Q={p,q,r} and has a fixed point in the centroid G of the reference triangle.
 
+**TP1(t)** - Let PaPbPc be the pedal triangle of a point P. Let A' be the pole of PbPc wrt circle (A,Pb,Pc) and similarly define B' and C'. If P lies on line OG, then A'B'C' and ABC are orthologic and the orthology center also lies on OG and has coordinates: (b^2 - c^2)^2 (-3 + t) - 2 a^4 t + a^2 (b^2 + c^2) (3 + t) : :
