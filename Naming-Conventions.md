@@ -6,15 +6,15 @@ The following transformations have been used for descriptions of non-ETC points:
 
 **PolarConj**- polar conjugate
 
-**CM1**- first X-circumconcevian conjugate introduced here: https://groups.io/g/euclid/message/5569 
+**CM1**- Kimberling-Pavlov conjugate introduced in the preamble to point X(55917) in ETC: https://faculty.evansville.edu/ck6/encyclopedia/ETCPart28.html
 
     u/((v/a2 + w/a3)(v/b2 + w/b3) - u^2/(a1*b1)) 
 
-**CM2**- second X-circumconcevian image introduced here: https://groups.io/g/euclid/message/5576 
+**CM2**- KP2
 
     u/((v/a2 - w/a3)(v/b2 - w/b3) - u^2/(a1*b1))
 
-**CM3**- third X-circumconcevian image introduced here: https://groups.io/g/euclid/message/5576 
+**CM3**- KP3
 
     u/((v/a2 + w/a3)(v/b2 + w/b3) + u^2/(a1*b1))
 
